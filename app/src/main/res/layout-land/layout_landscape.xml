@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="24dp"
+    android:background="#E3F2FD">
+
+    <!-- KIRI: Judul -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvJudul"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Katalog Oli Motor Matic"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"/>
+    </LinearLayout>
+
+    <!-- KANAN: Tombol -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnLihatData"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lihat Data"
+            android:backgroundTint="#64B5F6"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnTambahData"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tambah Data"
+            android:backgroundTint="#64B5F6"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnCari"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cari Oli"
+            android:backgroundTint="#64B5F6"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+</LinearLayout>
